@@ -1,16 +1,51 @@
-# React + Vite
+# 🌿 IEEE P.R.I.S.M. '26
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Protocol for Resource Integrity & Sustainable Monitoring**
 
-Currently, two official plugins are available:
+The official web portal for P.R.I.S.M. '26, an elite structural engineering and telemetry symposium merging high-tech automation with strict ecological accountability. Orchestrated by the **IEEE VSSUT Student Branch & CASS Society**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📖 About The Project
 
-## React Compiler
+In an era where rapid technological advancement often comes at a severe ecological cost, P.R.I.S.M. disrupts the traditional tech narrative. This platform serves as the digital hub for Environment Week 2026 (June 4th - 7th, 2026), hosting registrations, event briefings, and global dialogues.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### The Four Pillars:
+1. **Technological Innovation** 
+2. **Ecological Accountability** 
+3. **Digital Resilience** 
+4. **Social Awareness** 
 
-## Expanding the ESLint configuration
+## 🏆 Tactical Arenas (Events)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Shadow Protocol**: Electronics Forensics Capture The Flag (CTF).
+- **Pitch Pulse**: Green Venture Capital Ideation Siege (Shark Tank Simulation).
+- **Circuit Rush**: Energy Optimized Grid Automation (Virtual Circuit Design).
+- **Meme Mania**: Climate Satire & Creative Advocacy.
+
+## ⚙️ Tech Stack
+
+- **Framework:** React.js (Vite)
+- **Styling:** Custom CSS (Fully responsive, dark-mode eco-theme)
+- **Icons:** Lucide React
+- **Hosting:** GitHub Pages / Vercel / Netlify (Update this based on your host)
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally on your machine.
+
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your system.
+
+### Installation
+1. **Clone the repository:**
+git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
+Navigate into the project directory:
+```bash`
+   cd your-repo-name
+```
+2. **Install dependencies:**
+bash`
+pm install`
+3. **Start the development server:**
+bash`
+pm run dev`
+The terminal will provide a local host link (usually http://localhost:5173). Click it to view the site in your browser.
