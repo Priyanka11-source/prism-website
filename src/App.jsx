@@ -15,6 +15,8 @@ import mememania from './assets/mememania.jpeg';
 import circuitrush from './assets/circuitrush.jpeg';
 import webinar1 from './assets/webinar1.jpeg';
 import webinar2 from './assets/webinar2.jpeg';
+import unstopLogo from './assets/unstop-logo.png';
+import truScholarLogo from './assets/truscholar-logo.png';
 import './App.css';
 
 // ---------------------------------------------------------------------------
@@ -140,14 +142,13 @@ export default function App() {
                   Protocol for Resource Integrity & Sustainable Monitoring. Empowering technological intelligence with natural structural integrity.
                 </p>
               </div>
-              <div className="footer-col-links">
+              <div className="footer-col-social">
                 <h3 className="footer-heading">
-                  <span className="footer-heading-dot"></span> Navigation Index
+                  <span className="footer-heading-dot"></span> Connect
                 </h3>
-                <ul className="footer-list">
-                  <li><button onClick={() => setActiveTab('home')} className="footer-link"><ChevronRight className="icon-tiny" /> Dashboard</button></li>
-                  <li><button onClick={() => setActiveTab('events')} className="footer-link"><ChevronRight className="icon-tiny" /> Major Leagues</button></li>
-                  <li><button onClick={() => setActiveTab('about')} className="footer-link"><ChevronRight className="icon-tiny" /> Our Directive</button></li>
+                <ul className="footer-social-list">
+                  <li><a href="https://www.instagram.com/ieeevssut/" target="_blank" rel="noopener noreferrer" className="footer-social-link"><ExternalLink className="icon-tiny" /> Instagram</a></li>
+                  <li><a href="https://www.linkedin.com/company/ieee-vssut-burla-student-branch/" target="_blank" rel="noopener noreferrer" className="footer-social-link"><ExternalLink className="icon-tiny" /> LinkedIn</a></li>
                 </ul>
               </div>
               <div className="footer-col-partners">
@@ -285,6 +286,28 @@ function HomeTab({ unstopLink, setTab, onOpenBrief }) {
           <StatCard title="Pitch Pulse" desc="Validating high-integrity green venture capital models." linkId="pitch" onOpen={onOpenBrief} icon={<Users className="stat-icon icon-gold" />} themeClass="theme-gold" />
           <StatCard title="Circuit Rush" desc="Power optimization and smart resource bidding indices." linkId="circuit" onOpen={onOpenBrief} icon={<Cpu className="stat-icon icon-green" />} themeClass="theme-green" />
           <StatCard title="Meme Mania" desc="Deconstructing carbon washing claims through satire." linkId="meme" onOpen={onOpenBrief} icon={<Terminal className="stat-icon icon-pink" />} themeClass="theme-pink" />
+        </div>
+      </div>
+
+      <div className="sponsors-section">
+        <div className="section-header">
+          <h2 className="section-title">Summit Alliances</h2>
+          <p className="section-subtitle">Official sponsors powering P.R.I.S.M. '26</p>
+        </div>
+
+        <div className="sponsor-grid">
+          <div className="sponsor-card sponsor-card-host" aria-label="Unstop logo">
+            <span className="sponsor-tagline">Powered By</span>
+            <div className="sponsor-logo-slot">
+              <img src={unstopLogo} alt="Unstop Logo" />
+            </div>
+          </div>
+          <div className="sponsor-card sponsor-card-partner" aria-label="TruScholar logo">
+            <span className="sponsor-tagline">Official Credential Partner</span>
+            <div className="sponsor-logo-slot">
+              <img src={truScholarLogo} alt="TruScholar Logo" />
+            </div>
+          </div>
         </div>
       </div>
 
